@@ -1,0 +1,73 @@
+NEURALBASE - CHANGELOG
+
+VERSION 3.2.0 - March 2024
+
+NEW FEATURES
+- Advanced AI Analytics: New machine learning models for predictive analytics
+- Real-time Collaboration: Multiple users can now edit workflows simultaneously
+- Custom Widgets: Build your own dashboard widgets with our Widget Builder
+- API Rate Limiting: New enterprise feature for better API management
+- Dark Mode: Full dark theme support across the entire platform
+
+IMPROVEMENTS
+- Dashboard loading speed improved by 40%
+- Enhanced search functionality with fuzzy matching
+- Better error messages and validation feedback
+- Improved mobile responsiveness
+- Updated UI components with modern design
+
+BUG FIXES
+- Fixed issue where CSV imports would fail with special characters
+- Resolved memory leak in long-running workflows
+- Fixed timezone display issues in reports
+- Corrected calculation errors in aggregate functions
+- Fixed notification badge not clearing properly
+
+VERSION 3.1.5 - February 2024
+
+NEW FEATURES
+- Webhook Integrations: Connect NeuralBase to external services
+- Scheduled Reports: Automatically send reports via email
+- Two-Factor Authentication: Enhanced security for all accounts
+- Export to PowerPoint: Generate presentation slides from dashboards
+
+IMPROVEMENTS
+- Faster data processing for large datasets
+- Enhanced filtering options in data tables
+- Better keyboard shortcuts and accessibility
+- Improved documentation with more examples
+
+BUG FIXES
+- Fixed login redirect issues
+- Resolved data export formatting problems
+- Fixed chart rendering on Safari browsers
+
+VERSION 3.1.0 - January 2024
+
+NEW FEATURES
+- Template Marketplace: Browse and use community-created templates
+- Advanced Permissions: Granular control over user access
+- Audit Logs: Track all changes and user activities
+- Custom Branding: White-label option for Enterprise customers
+
+IMPROVEMENTS
+- Redesigned onboarding flow
+- Enhanced data validation rules
+- Better error recovery mechanisms
+- Improved API documentation
+
+BUG FIXES
+- Fixed workflow execution timeout issues
+- Resolved duplicate notification problems
+- Fixed data sync delays with external databases
+
+VERSION 3.0.0 - December 2023
+
+MAJOR RELEASE
+- Complete platform redesign with modern UI
+- New AI-powered recommendation engine
+- Rebuilt workflow engine for better performance
+- Enhanced security with SOC 2 Type II compliance
+- New pricing tiers with more flexible options
+
+This release represents a major milestone for NeuralBase with significant improvements across all areas of the platform.

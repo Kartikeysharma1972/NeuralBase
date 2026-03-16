@@ -1,0 +1,31 @@
+SAMPLE QUESTIONS TO TEST THE AI KNOWLEDGE BASE
+
+1. How do I reset my password?
+
+2. What file formats does NeuralBase support for upload?
+
+3. How can I invite team members to my workspace?
+
+4. What are the differences between the pricing plans?
+
+5. Is my data secure on NeuralBase?
+
+6. What's new in version 3.2.0?
+
+7. How do I export my data from NeuralBase?
+
+8. Does NeuralBase offer a free trial?
+
+9. What integrations are available?
+
+10. How do I connect my database to NeuralBase?
+
+11. What happens if I exceed my storage limit?
+
+12. Can I use NeuralBase on my phone?
+
+13. What kind of customer support is available?
+
+14. How do I create an automated workflow?
+
+15. What are the API rate limits for different plans?

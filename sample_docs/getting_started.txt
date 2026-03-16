@@ -1,0 +1,83 @@
+NEURALBASE - GETTING STARTED GUIDE
+
+Welcome to NeuralBase!
+
+NeuralBase is a powerful SaaS platform designed to help you manage your data, automate workflows, and gain insights through AI-powered analytics.
+
+ACCOUNT SETUP
+
+To get started with NeuralBase:
+
+1. Sign up at https://neuralbase.io/signup
+2. Verify your email address
+3. Complete your profile setup
+4. Choose your subscription plan (Starter, Professional, or Enterprise)
+
+PASSWORD RESET
+
+If you forget your password, you can reset it easily:
+
+1. Go to the login page
+2. Click "Forgot Password"
+3. Enter your registered email address
+4. Check your email for a reset link
+5. Click the link and create a new password
+6. Your password must be at least 8 characters with one uppercase letter, one number, and one special character
+
+DASHBOARD OVERVIEW
+
+Once logged in, you'll see your main dashboard with:
+
+- Quick Stats: Overview of your data usage, active workflows, and recent activity
+- Recent Projects: Your 5 most recently accessed projects
+- Notifications: System alerts and updates
+- Quick Actions: Shortcuts to create new projects, upload data, or run workflows
+
+CREATING YOUR FIRST PROJECT
+
+1. Click "New Project" from the dashboard
+2. Enter a project name and description
+3. Select a project template or start from scratch
+4. Configure your data sources
+5. Click "Create Project"
+
+DATA IMPORT
+
+NeuralBase supports multiple data import methods:
+
+- CSV/Excel Upload: Drag and drop files up to 100MB
+- API Integration: Connect to external APIs using our REST connector
+- Database Connection: Direct connection to MySQL, PostgreSQL, MongoDB
+- Cloud Storage: Import from AWS S3, Google Cloud Storage, or Azure Blob
+
+WORKSPACE COLLABORATION
+
+Invite team members to collaborate:
+
+1. Go to Settings > Team
+2. Click "Invite Member"
+3. Enter their email address
+4. Assign a role (Viewer, Editor, or Admin)
+5. Click "Send Invitation"
+
+Team members will receive an email invitation and can join your workspace immediately.
+
+SUPPORT AND RESOURCES
+
+- Documentation: https://docs.neuralbase.io
+- Video Tutorials: https://neuralbase.io/tutorials
+- Community Forum: https://community.neuralbase.io
+- Email Support: support@neuralbase.io
+- Live Chat: Available 24/7 for Professional and Enterprise plans
+
+NEXT STEPS
+
+Now that you're set up, explore these features:
+
+1. Build your first AI workflow
+2. Connect your data sources
+3. Create custom dashboards
+4. Set up automated reports
+5. Explore our template library
+
+Happy building with NeuralBase!
